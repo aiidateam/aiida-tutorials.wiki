@@ -4,6 +4,6 @@
 * Don't assign suggested time slots for pre-recorded talks. Instead, just add links to the talks they have to watch for each hands-on session in the time slot of the hands-on session. This to avoid any confusion about the starting time of the tutorial
 
 
-## QUESTIONS:
+### QUESTIONS:
 
 * After the tutorial ends, we no longer check the slack workspace. But slack can be a nice way for them to continue asking questions as they keep going through the material. Maybe we should have a user questions channel on the aiida slack where we can direct them (and other users) to ask questions?

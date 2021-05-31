@@ -13,4 +13,4 @@ It is important to consider this aspect. Things that we have tested:
 ### QUESTIONS:
 
 * After the tutorial ends, we no longer check the slack workspace. But slack can be a nice way for them to continue asking questions as they keep going through the material. Maybe we should have a user questions channel on the aiida slack where we can direct them (and other users) to ask questions?
-* People (understandably) didn't like the use of Zoom chat, maybe switch from slack to Zulip.
+* People (understandably) didn't like the use of Zoom chat, maybe switch from slack to [Zulip](https://zulipchat.com/).

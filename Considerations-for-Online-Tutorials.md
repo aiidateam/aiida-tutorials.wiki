@@ -1,0 +1,1 @@
+* Don't use Breakout Rooms during the hands-on, instead stay in the main room and use Breakout Rooms to solve issues or discuss specific subjects.

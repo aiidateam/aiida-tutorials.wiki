@@ -5,6 +5,11 @@
 * Historically we had around 80% average attendance: we can support up to 60 participants (48 net) in each group.
 
 
+### Networking and Social interaction
+
+It is important to consider this aspect. Things that we have tested:
+* July 2020: Scientific speed dating?
+
 ### QUESTIONS:
 
 * After the tutorial ends, we no longer check the slack workspace. But slack can be a nice way for them to continue asking questions as they keep going through the material. Maybe we should have a user questions channel on the aiida slack where we can direct them (and other users) to ask questions?

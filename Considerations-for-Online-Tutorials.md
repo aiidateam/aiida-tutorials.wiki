@@ -3,7 +3,7 @@
 * We need to present how Zoom works in the beginning of the Tutorial.
 * Don't assign suggested time slots for pre-recorded talks. Instead, just add links to the talks they have to watch for each hands-on session in the time slot of the hands-on session. This to avoid any confusion about the starting time of the tutorial.
 * Historically we had around 80% average attendance: we can support up to 60 participants (48 net) in each group.
-
+* It is convenient to record the explanations during the hands-on sessions so participants can watch it later.
 
 ### Networking and Social interaction
 

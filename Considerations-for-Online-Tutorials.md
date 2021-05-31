@@ -1,7 +1,8 @@
 * Don't use Breakout Rooms during the hands-on, instead stay in the main room and use Breakout Rooms to solve issues or discuss specific subjects.
 * Slack vs. Zoom: Quick questions to Zoom (chat or Breakout Rooms) for longer discussions Slack (and threads in slack) is favored.
 * We need to present how Zoom works in the beginning of the Tutorial.
-* Don't assign suggested time slots for pre-recorded talks. Instead, just add links to the talks they have to watch for each hands-on session in the time slot of the hands-on session. This to avoid any confusion about the starting time of the tutorial
+* Don't assign suggested time slots for pre-recorded talks. Instead, just add links to the talks they have to watch for each hands-on session in the time slot of the hands-on session. This to avoid any confusion about the starting time of the tutorial.
+* Historically we had around 80% average attendance: we can support up to 60 participants (48 net) in each group.
 
 
 ### QUESTIONS:

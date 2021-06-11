@@ -7,3 +7,7 @@
 The baseline for our documentation style is to follow [the conventions from the executable books project](https://github.com/executablebooks/.github/blob/master/CONTRIBUTING.md#documentation). These are also consistent with the `aiida-core` docs ["Style guide" from the wiki](https://github.com/aiidateam/aiida-core/wiki/Writing-documentation#style-guide), for everything that is not related to syntax.
 
 Many of the directives have been converted into their MyST version using colons `:::` instead of backticks `` ``` `` for the code fences. This was done automatically by the converter, but it's a good convention for non-code directives since this way they are also rendered correctly when working in any standard Markdown editor. This is possible because we have activated [the `"colon_fence"` extension of MyST](https://myst-parser.readthedocs.io/en/latest/using/syntax-optional.html#code-fences-using-colons).
+
+## Resources
+
+- [MyST Cheatsheet](https://jupyterbook.org/reference/cheatsheet.html)

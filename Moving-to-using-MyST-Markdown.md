@@ -4,8 +4,28 @@
 
 The baseline for our documentation style is to follow [the conventions from the executable books project](https://github.com/executablebooks/.github/blob/master/CONTRIBUTING.md#documentation). These are also consistent with the `aiida-core` docs ["Style guide" from the wiki](https://github.com/aiidateam/aiida-core/wiki/Writing-documentation#style-guide), for everything that is not related to syntax.
 
+### Style conventions
+
+#### Code fences
+
 Many of the directives have been converted into their MyST version using colons `:::` instead of backticks `` ``` `` for the code fences. This was done automatically by the converter, but it's a good convention for non-code directives since this way they are also rendered correctly when working in any standard Markdown editor. This is possible because we have activated [the `"colon_fence"` extension of MyST](https://myst-parser.readthedocs.io/en/latest/using/syntax-optional.html#code-fences-using-colons).
+
+#### Links
+
+When considering how to link to a page on another website, you should try to use links in this order:
+
+1. Using `intersphinx` links:\
+  ```Documentation on {ref}`how to package plugins <aiida:how-to:plugin-codes>`.```
+
+2. Using default Markdown syntax:\
+  ```[Guidelines on plugin design](<https://aiida.readthedocs.io/projects/aiida-core/en/latest/topics/plugins.html#guidelines-for-plugin-design>)```
+
+3. Using HTML:\
+  ```Rundown of <a href="https://github.com/aiidateam/aiida-diff#repository-contents"> repository contents of the aiida-diff package]</a> (the default output of the plugin cutter.```
+
+[1] has the advantage that it won't break in case the reference isn't changed in the interlinked documentation.\
+[1-2] have the advantage that breaks are caught by Sphinx `linkcheck`, and hence the current CI setup.
 
 ### Resources
 
-- [MyST Cheatsheet](https://jupyterbook.org/reference/cheatsheet.html)
+- [MyST Cheatsheet](https://jupyterbook.org/reference/cheatsheet.html) 🎉 

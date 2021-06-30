@@ -7,6 +7,7 @@ The baseline for our documentation style is to follow [the conventions from the 
 ## Resources
 
 - [MyST Cheatsheet](https://jupyterbook.org/reference/cheatsheet.html) 🎉 
+- [MyST Reference](https://myst-parser.readthedocs.io/en/latest/syntax/reference.html) 🥳 
 
 ## Style conventions
 

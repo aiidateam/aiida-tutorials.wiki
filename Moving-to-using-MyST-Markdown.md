@@ -60,3 +60,23 @@ To tell the work chain to wait for this process to finish before continuing the 
 This renders as follows:
 
 ![](https://filedn.com/lsOzB8TTUIDz2WkFj8o6qhp/permanent/further_reading_example.png)
+
+To distinguish between different types of further reading, you can add an icon easily using the following syntax:
+
+```md
+:::{margin} {{ python }} **Decorators**
+A decorator can be used to add functionality to an existing function.
+You can read more about them [here](https://pythonbasics.org/decorators/).
+:::
+```
+
+Note the `{{ python }}` Jinja syntax. There are three icons (so far) that you can use like this:
+
+* `{{ python }}` for links to further reading on Python concepts.<br/>
+  ![](https://filedn.com/lsOzB8TTUIDz2WkFj8o6qhp/permanent/python_icon_example.png)
+* `{{ aiida }}` for links to further reading on AiiDA concepts.<br/>
+  ![](https://filedn.com/lsOzB8TTUIDz2WkFj8o6qhp/permanent/aiida_icon_example.png)
+* `{{ download }}` to indicate a download link (can e.g. be used for scripts).<br/>
+  ![](https://filedn.com/lsOzB8TTUIDz2WkFj8o6qhp/permanent/download_icon_example.png)
+
+

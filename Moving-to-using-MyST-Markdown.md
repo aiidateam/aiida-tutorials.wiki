@@ -61,7 +61,7 @@ This renders as follows:
 
 ![](https://filedn.com/lsOzB8TTUIDz2WkFj8o6qhp/permanent/further_reading_example.png)
 
-To distinguish between different types of further reading, you can add an icon easily using the following syntax:
+To distinguish between different types of margin content, you can add an icon easily using the following syntax:
 
 ```md
 :::{margin} {{ python }} **Decorators**
